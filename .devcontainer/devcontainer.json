@@ -1,7 +1,7 @@
 {
   "image": "mcr.microsoft.com/devcontainers/universal:2",
   "features": {}
-}function Extract-Value(
+}function Extract-Value( Zain_H155-383_4G
     [string[]]$Lines,
     [string]$Name Zain_H155-383_4G
 ) {
